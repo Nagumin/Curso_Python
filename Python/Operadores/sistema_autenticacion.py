@@ -1,0 +1,12 @@
+print('*** Sistema de Autenticación ***')
+
+USUARIO_VALIDO = 'admin'
+PASSWORD_VALIDO = '123'
+
+usuario_ingresado = input('Cuál es tu usuario? ')
+password_ingresado = input('Cuál es tu password? ')
+
+son_datos_correctos = (usuario_ingresado.strip() == USUARIO_VALIDO
+                       and password_ingresado.strip() == PASSWORD_VALIDO)
+
+print(f'Los datos son correctos?: {son_datos_correctos}')
